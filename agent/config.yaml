@@ -1,0 +1,11 @@
+agent:
+  host_id: "host-001"
+  interval_seconds: 5
+
+backend:
+  enabled: false
+  url: "http://localhost:8000/ingest"
+
+features:
+  process_monitoring: true
+  top_n_processes: 5
